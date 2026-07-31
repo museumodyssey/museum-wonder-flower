@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#72d6e8">
+  <meta name="description" content="The Museum Wonder Flower — çocuklar için renkli, iki dilli ve etkileşimli müze görevleri.">
+  <title>The Museum Wonder Flower</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky-shape shape-one" aria-hidden="true"></div>
+  <div class="sky-shape shape-two" aria-hidden="true"></div>
+  <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="Sesleri aç">♪ <span>Sesler kapalı</span></button>
+
+  <main>
+    <section class="welcome" id="welcome" aria-labelledby="welcomeTitle">
+      <p class="brand">Museum Odyssey Kids</p>
+      <div class="bud" aria-hidden="true"><span></span><i></i></div>
+      <h1 id="welcomeTitle">The Museum<br><strong>Wonder Flower</strong></h1>
+      <p>Tap the bud and let your curiosity bloom!</p>
+      <p class="turkish">Tomurcuğa dokun, merakın çiçek açsın!</p>
+      <button class="bloom-button" id="bloomButton" type="button">Bloom!<small>Çiçek Aç!</small></button>
+      <p class="age-note">For curious explorers ages 7–12 · 7–12 yaş meraklıları için</p>
+    </section>
+
+    <section class="garden" id="garden" hidden aria-labelledby="gardenTitle">
+      <header>
+        <p class="brand">Museum Odyssey Kids · Digital Garden</p>
+        <h2 id="gardenTitle">Pick a petal!</h2>
+        <p>Bir taç yaprak seç!</p>
+      </header>
+
+      <div class="flower-stage">
+        <div class="flower" id="flower" role="group" aria-label="Müze görev kategorileri"></div>
+        <button class="flower-heart" id="surpriseButton" type="button" aria-label="Sürpriz bir görev seç">
+          <span>?</span><small>Surprise<br>Sürpriz</small>
+        </button>
+        <div class="stem" aria-hidden="true"><i></i><b></b></div>
+      </div>
+
+      <aside class="how-to">
+        <span class="bee" aria-hidden="true">●</span>
+        <h3>How to play · Nasıl oynanır?</h3>
+        <p><b>1.</b> Pick a colourful petal. <em>Renkli bir yaprak seç.</em></p>
+        <p><b>2.</b> Try the museum mission. <em>Müze görevini dene.</em></p>
+        <p><b>3.</b> There are no wrong answers! <em>Yanlış cevap yok!</em></p>
+      </aside>
+
+      <footer>Museum Odyssey Kids · Wonder Object No. WK–001 · 70 missions</footer>
+    </section>
+
+    <dialog id="missionDialog" class="mission-dialog" aria-labelledby="missionCategory">
+      <article class="mission-card" id="missionCard">
+        <button id="closeDialog" class="close-button" type="button" aria-label="Kartı kapat">×</button>
+        <div class="category-bubble" id="categoryIcon" aria-hidden="true">👀</div>
+        <p class="mission-number">MUSEUM MISSION <span id="missionNumber">01</span>/70</p>
+        <h2 id="missionCategory">SPOT IT · FARK ET</h2>
+        <p class="mission-en" id="missionEn"></p>
+        <p class="mission-tr" id="missionTr"></p>
+        <div class="actions">
+          <button id="anotherMission" type="button">Another mission<small>Başka görev</small></button>
+          <button id="backToFlower" type="button">Back to flower<small>Çiçeğe dön</small></button>
+          <button id="shareMission" type="button">Share<small>Paylaş</small></button>
+        </div>
+        <p id="shareStatus" class="share-status" role="status" aria-live="polite"></p>
+      </article>
+    </dialog>
+  </main>
+
+  <script src="prompts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
